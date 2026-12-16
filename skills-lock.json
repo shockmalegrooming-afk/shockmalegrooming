@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "convert-documents-to-markdown": {
+      "commit": "6feb6c2aedd69b97fa8af112ffeb187dcf79986e",
+      "computedHash": "8551a13cf56aa82e2d584a93c229ce6dbf4c3fd4e7373b20651f44e6d551e784",
+      "skillPath": "skills/convert-documents-to-markdown/SKILL.md",
+      "source": "firecrawl/anydoc",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
